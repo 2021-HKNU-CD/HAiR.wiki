@@ -1,0 +1,13 @@
+# requirements
+- pyqt5
+- pyngrok
+- qrcode
+- qimage2ndarray
+- cv2
+
+# install
+`pip install PyQt5 pyngrok arcade qimage2ndarray opencv-python`
+
+# UI 설계
+
+![UI of start screen](https://jinwoo17962.synology.me/hair/start.png)
